@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "arcanism:item/covered_rg_alloy_wire"
+  }
+}

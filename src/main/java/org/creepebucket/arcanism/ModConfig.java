@@ -10,6 +10,7 @@ public class ModConfig {
 	public final ModConfigSpec.DoubleValue fuelValueMultiplier;
 	public final ModConfigSpec.BooleanValue moreBalancedFuel;
 	public final ModConfigSpec.BooleanValue disableAnimations;
+	public final ModConfigSpec.BooleanValue alwaysShowTooltip;
 	public final ModConfigSpec.DoubleValue castMass;
 	public final ModConfigSpec.DoubleValue breakEnergyPerHardness;
 	public final ModConfigSpec.DoubleValue globalCastCostMult;
@@ -108,6 +109,11 @@ public class ModConfig {
 		disableAnimations = builder.comment("禁用动画")
 				.translation("arcanism.config.disable_animations")
 				.define("disable_animations", false);
+
+		alwaysShowTooltip = builder.comment("始终展开物品提示框",
+						"开启后不再需要按住 Shift/Alt/Tab/Ctrl, 物品提示框会直接显示全部信息")
+				.translation("arcanism.config.always_show_tooltip")
+				.define("always_show_tooltip", false);
 
 		builder.pop();
 

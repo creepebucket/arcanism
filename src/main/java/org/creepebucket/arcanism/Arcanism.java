@@ -26,6 +26,7 @@ public class Arcanism {
 		modContainer.registerConfig(net.neoforged.fml.config.ModConfig.Type.COMMON, ModConfig.CONFIG_SPEC);
 
 		ModItems.register(modEventBus);
+		ModMaterialItems.register(modEventBus);
 		ModBlocks.register(modEventBus);
 		ModFluids.register(modEventBus);
 		MananetNodeBlocks.register(modEventBus);
@@ -43,6 +44,7 @@ public class Arcanism {
         ModParticleTypes.register(modEventBus);
         modEventBus.addListener((RegisterTicketControllersEvent event) -> event.register(SPELL_ENTITY_TICKET_CONTROLLER));
         modEventBus.addListener(CapabilityHandler::registerCapabilities);
+        modEventBus.addListener(ModDataMaps::register);
 
         if (FMLEnvironment.getDist() == Dist.CLIENT) {
 			modContainer.registerExtensionPoint(IConfigScreenFactory.class, ConfigurationScreen::new);

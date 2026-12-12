@@ -4,6 +4,7 @@ import net.minecraft.ChatFormatting;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.network.chat.Component;
 import net.minecraft.world.item.ItemStack;
+import org.creepebucket.arcanism.ModConfig;
 import org.creepebucket.arcanism.mananet.machines.BasicMachine;
 import org.creepebucket.arcanism.utils.RelativeBlockPos;
 
@@ -14,10 +15,12 @@ import static org.creepebucket.arcanism.Arcanism.MODID;
 public class BasicMachineTooltip {
 
     public static void append(ItemStack stack, List<Component> tooltip, BasicMachine machine, boolean ctrl, boolean shift, boolean alt, boolean tabKey) {
-        tooltip.add(Component.translatable("tooltip." + MODID + ".machine.key_shift", "Shift").withStyle(ChatFormatting.DARK_GRAY));
-        tooltip.add(Component.translatable("tooltip." + MODID + ".machine.key_alt", "Alt").withStyle(ChatFormatting.DARK_GRAY));
-        tooltip.add(Component.translatable("tooltip." + MODID + ".machine.key_tab", "Tab").withStyle(ChatFormatting.DARK_GRAY));
-        tooltip.add(Component.translatable("tooltip." + MODID + ".machine.key_ctrl", "Ctrl").withStyle(ChatFormatting.DARK_GRAY));
+        if (!ModConfig.CONFIG.alwaysShowTooltip.get()) {
+            tooltip.add(Component.translatable("tooltip." + MODID + ".machine.key_shift", "Shift").withStyle(ChatFormatting.DARK_GRAY));
+            tooltip.add(Component.translatable("tooltip." + MODID + ".machine.key_alt", "Alt").withStyle(ChatFormatting.DARK_GRAY));
+            tooltip.add(Component.translatable("tooltip." + MODID + ".machine.key_tab", "Tab").withStyle(ChatFormatting.DARK_GRAY));
+            tooltip.add(Component.translatable("tooltip." + MODID + ".machine.key_ctrl", "Ctrl").withStyle(ChatFormatting.DARK_GRAY));
+        }
 
         String blockId = BuiltInRegistries.BLOCK.getKey(machine).getPath();
         if (shift) {

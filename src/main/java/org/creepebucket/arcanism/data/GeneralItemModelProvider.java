@@ -5,6 +5,8 @@ import net.minecraft.data.CachedOutput;
 import net.minecraft.data.DataProvider;
 import net.minecraft.data.PackOutput;
 import net.minecraft.resources.Identifier;
+import net.minecraft.world.item.Item;
+import net.neoforged.neoforge.registries.DeferredItem;
 
 import java.nio.file.Path;
 import java.util.ArrayList;
@@ -12,11 +14,23 @@ import java.util.List;
 import java.util.concurrent.CompletableFuture;
 
 import static org.creepebucket.arcanism.Arcanism.MODID;
+import static org.creepebucket.arcanism.registries.ModItems.*;
 
 /**
  * 为通用物品生成简单的 generated 模型 + client items
  */
 public class GeneralItemModelProvider implements DataProvider {
+    public static final List<DeferredItem<? extends Item>> MODEL_ITEMS = new ArrayList<>();
+
+    static {
+        MODEL_ITEMS.add(WAND_ITEM_PLACEHOLDER);
+        MODEL_ITEMS.add(WAND);
+        MODEL_ITEMS.add(MANA_CELL_SIZE_1);
+        MODEL_ITEMS.add(MANA_CELL_SIZE_2);
+        MODEL_ITEMS.add(MANA_CELL_SIZE_3);
+        MODEL_ITEMS.add(MANA_CELL_SIZE_4);
+        MODEL_ITEMS.add(MANA_CELL_SIZE_5);
+    }
 
     private final PackOutput.PathProvider modelsProvider;
     private final PackOutput.PathProvider itemsProvider;
@@ -30,15 +44,8 @@ public class GeneralItemModelProvider implements DataProvider {
     public CompletableFuture<?> run(CachedOutput cache) {
         List<CompletableFuture<?>> futures = new ArrayList<>();
 
-        for (String name : List.of(
-                "mana_cell_size_1",
-                "mana_cell_size_2",
-                "mana_cell_size_3",
-                "mana_cell_size_4",
-                "mana_cell_size_5",
-                "rg_alloy_wand",
-                "wand_item_placeholder"
-        )) {
+        for (var item : MODEL_ITEMS) {
+            String name = item.getKey().identifier().getPath();
             // models/item/<name>.json
             JsonObject model = new JsonObject();
             model.addProperty("parent", "minecraft:item/generated");

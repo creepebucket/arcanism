@@ -119,8 +119,8 @@ public class NetNodeBlockEntityBER implements BlockEntityRenderer<NetNodeBlockEn
                 Vec3 lastNormalXPixel = null;
                 for (int j = 0; j < centers.size(); j++) {
                     Vec3 avg;
-                    if (j == 0) avg = facingToCpDirection.get(direction);
-                    else if (j == centers.size() - 1) avg = facingToCpDirection.get(connectedFace);
+                    if (j == 0) avg = facingToUnit.get(direction);
+                    else if (j == centers.size() - 1) avg = facingToUnit.get(connectedFace.getOpposite());
                     else {
                         var leftDir = centers.get(j).subtract(centers.get(j - 1));
                         var rightDir = centers.get(j + 1).subtract(centers.get(j));

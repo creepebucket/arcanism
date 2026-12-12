@@ -1,0 +1,184 @@
+{
+  "values": {
+    "arcanism:isotope_copper_ingot": {
+      "mana_capacity": {
+        "momentum": 3.0E8,
+        "pressure": 2.0E8,
+        "radiation": 3.0E8,
+        "temperature": 1.55E9
+      },
+      "mana_conductivity": {
+        "momentum": 490.0,
+        "pressure": 510.0,
+        "radiation": 460.0,
+        "temperature": 100.0
+      },
+      "tier": 3
+    },
+    "arcanism:isotope_gold_ingot": {
+      "mana_capacity": {
+        "momentum": 1.55E9,
+        "pressure": 3.0E8,
+        "radiation": 2.0E8,
+        "temperature": 3.0E8
+      },
+      "mana_conductivity": {
+        "momentum": 105.0,
+        "pressure": 500.0,
+        "radiation": 500.0,
+        "temperature": 470.0
+      },
+      "tier": 3
+    },
+    "arcanism:isotope_iron_ingot": {
+      "mana_capacity": {
+        "momentum": 3.0E8,
+        "pressure": 1.6E9,
+        "radiation": 3.0E8,
+        "temperature": 2.0E8
+      },
+      "mana_conductivity": {
+        "momentum": 480.0,
+        "pressure": 95.0,
+        "radiation": 480.0,
+        "temperature": 490.0
+      },
+      "tier": 3
+    },
+    "arcanism:isotope_silver_ingot": {
+      "mana_capacity": {
+        "momentum": 2.0E8,
+        "pressure": 2.0E8,
+        "radiation": 1.6E9,
+        "temperature": 3.0E8
+      },
+      "mana_conductivity": {
+        "momentum": 500.0,
+        "pressure": 520.0,
+        "radiation": 90.0,
+        "temperature": 480.0
+      },
+      "tier": 3
+    },
+    "arcanism:silver_ingot": {
+      "mana_capacity": {
+        "momentum": 6.0E8,
+        "pressure": 5.0E8,
+        "radiation": 1.0E9,
+        "temperature": 6.0E8
+      },
+      "mana_conductivity": {
+        "momentum": 400.0,
+        "pressure": 450.0,
+        "radiation": 210.0,
+        "temperature": 400.0
+      },
+      "tier": 2
+    },
+    "minecraft:ancient_debris": {
+      "mana_capacity": {
+        "momentum": 2000000.0,
+        "pressure": 2000000.0,
+        "radiation": 2000000.0,
+        "temperature": 2000000.0
+      },
+      "mana_conductivity": {
+        "momentum": 250.0,
+        "pressure": 250.0,
+        "radiation": 250.0,
+        "temperature": 250.0
+      },
+      "tier": 3
+    },
+    "minecraft:copper_ingot": {
+      "mana_capacity": {
+        "momentum": 6.0E8,
+        "pressure": 6.0E8,
+        "radiation": 9.0E8,
+        "temperature": 9.0E8
+      },
+      "mana_conductivity": {
+        "momentum": 380.0,
+        "pressure": 380.0,
+        "radiation": 240.0,
+        "temperature": 240.0
+      },
+      "tier": 1
+    },
+    "minecraft:diamond": {
+      "mana_capacity": {
+        "momentum": 400.0,
+        "pressure": 400.0,
+        "radiation": 400.0,
+        "temperature": 400.0
+      },
+      "mana_conductivity": {
+        "momentum": 0.1,
+        "pressure": 0.1,
+        "radiation": 0.1,
+        "temperature": 0.1
+      },
+      "tier": 3
+    },
+    "minecraft:gold_ingot": {
+      "mana_capacity": {
+        "momentum": 1.0E9,
+        "pressure": 5.0E8,
+        "radiation": 6.0E8,
+        "temperature": 5.0E8
+      },
+      "mana_conductivity": {
+        "momentum": 210.0,
+        "pressure": 450.0,
+        "radiation": 380.0,
+        "temperature": 420.0
+      },
+      "tier": 2
+    },
+    "minecraft:iron_ingot": {
+      "mana_capacity": {
+        "momentum": 7.0E8,
+        "pressure": 9.0E8,
+        "radiation": 6.0E8,
+        "temperature": 8.0E8
+      },
+      "mana_conductivity": {
+        "momentum": 300.0,
+        "pressure": 260.0,
+        "radiation": 320.0,
+        "temperature": 280.0
+      },
+      "tier": 1
+    },
+    "minecraft:potion": {
+      "mana_capacity": {
+        "momentum": 1.4E7,
+        "pressure": 2.0E7,
+        "radiation": 4000000.0,
+        "temperature": 3.0E7
+      },
+      "mana_conductivity": {
+        "momentum": 35.714,
+        "pressure": 25.0,
+        "radiation": 125.0,
+        "temperature": 16.667
+      },
+      "tier": 1
+    },
+    "minecraft:water_bucket": {
+      "mana_capacity": {
+        "momentum": 1.4E7,
+        "pressure": 2.0E7,
+        "radiation": 4000000.0,
+        "temperature": 3.0E7
+      },
+      "mana_conductivity": {
+        "momentum": 35.714,
+        "pressure": 25.0,
+        "radiation": 125.0,
+        "temperature": 16.667
+      },
+      "tier": 1
+    }
+  }
+}
