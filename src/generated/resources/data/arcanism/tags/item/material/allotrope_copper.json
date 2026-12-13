@@ -1,5 +1,11 @@
 {
   "values": [
-    "arcanism:allotrope_copper_ingot"
+    "#arcanism:material/allotrope_copper/ingot",
+    "#arcanism:material/allotrope_copper/nugget",
+    "#arcanism:material/allotrope_copper/block",
+    "#arcanism:material/allotrope_copper/ore",
+    "#arcanism:material/allotrope_copper/raw",
+    "#arcanism:material/allotrope_copper/dust",
+    "#arcanism:material/allotrope_copper/plate"
   ]
 }

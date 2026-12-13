@@ -1,0 +1,9 @@
+{
+  "values": [
+    {
+      "id": "#c:ores/silver",
+      "required": false
+    },
+    "arcanism:silver_ore"
+  ]
+}

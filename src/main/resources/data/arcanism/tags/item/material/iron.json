@@ -1,5 +1,11 @@
 {
   "values": [
-    "minecraft:iron_ingot"
+    "#arcanism:material/iron/ingot",
+    "#arcanism:material/iron/nugget",
+    "#arcanism:material/iron/block",
+    "#arcanism:material/iron/ore",
+    "#arcanism:material/iron/raw",
+    "#arcanism:material/iron/dust",
+    "#arcanism:material/iron/plate"
   ]
 }

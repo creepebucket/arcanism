@@ -1,20 +1,24 @@
 package org.creepebucket.arcanism.registries;
 
 import net.minecraft.core.HolderLookup;
+import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.data.PackOutput;
 import net.minecraft.data.tags.TagsProvider;
+import net.minecraft.tags.ItemTags;
 import net.minecraft.tags.TagKey;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.level.block.Block;
 import net.neoforged.neoforge.common.data.ItemTagsProvider;
 import net.neoforged.neoforge.registries.DeferredItem;
+import org.creepebucket.arcanism.utils.registry.MaterialRegistry;
 
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 import java.util.concurrent.CompletableFuture;
 
+import static net.minecraft.resources.Identifier.fromNamespaceAndPath;
 import static org.creepebucket.arcanism.Arcanism.MODID;
 
 public class ModItemTagProvider extends ItemTagsProvider {
@@ -62,12 +66,24 @@ public class ModItemTagProvider extends ItemTagsProvider {
         // 添加队列中的标签
         for (var i : taggingQueue.entrySet()) this.tag(i.getKey()).add(i.getValue().stream().map(DeferredItem::get).toArray(Item[]::new));
 
+        // 材料变种：把约定 c 标签并入 arcanism 材料标签
+        for (var variant : MaterialRegistry.ITEM_VARIANTS) {
+            var material = variant.material();
+            var prefix = variant.prefix();
+            var typeTag = this.tag(prefix.tag(material));
+            var conventionalTag = prefix.conventionalTag(material);
+            typeTag.addOptionalTag(conventionalTag);
+            if (BuiltInRegistries.ITEM.getKey(variant.item().value()).getNamespace().equals(MODID)) {
+                typeTag.add(variant.item().value());
+                this.tag(prefix.parentTag()).add(variant.item().value());
+                this.tag(conventionalTag).add(variant.item().value());
+            }
+            this.tag(material.itemTag).addTag(prefix.tag(material));
+        }
+
         // 原版物品的材质绑定
-        this.tag(ModTagKeys.MATERIAL_IRON).add(Items.IRON_INGOT);
-        this.tag(ModTagKeys.MATERIAL_COPPER).add(Items.COPPER_INGOT);
-        this.tag(ModTagKeys.MATERIAL_GOLD).add(Items.GOLD_INGOT);
         this.tag(ModTagKeys.MATERIAL_WATER).add(Items.WATER_BUCKET, Items.POTION);
         this.tag(ModTagKeys.MATERIAL_ANCIENT_DEBRIS).add(Items.ANCIENT_DEBRIS);
-        this.tag(ModTagKeys.MATERIAL_DIAMOND).add(Items.DIAMOND);
+        this.tag(ModTagKeys.MATERIAL_DIAMOND).add(Items.DIAMOND).addOptionalTag(ItemTags.create(fromNamespaceAndPath("c", "gems/diamond")));
     }
 }

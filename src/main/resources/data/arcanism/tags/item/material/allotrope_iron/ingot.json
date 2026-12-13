@@ -1,5 +1,9 @@
 {
   "values": [
+    {
+      "id": "#c:ingots/allotrope_iron",
+      "required": false
+    },
     "arcanism:allotrope_iron_ingot"
   ]
 }

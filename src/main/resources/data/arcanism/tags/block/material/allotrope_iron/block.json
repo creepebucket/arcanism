@@ -1,0 +1,9 @@
+{
+  "values": [
+    {
+      "id": "#c:storage_blocks/allotrope_iron",
+      "required": false
+    },
+    "arcanism:allotrope_iron_block"
+  ]
+}

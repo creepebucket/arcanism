@@ -1,0 +1,9 @@
+{
+  "values": [
+    {
+      "id": "#c:raw_materials/allotrope_gold",
+      "required": false
+    },
+    "arcanism:allotrope_gold_raw"
+  ]
+}

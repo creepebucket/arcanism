@@ -1,5 +1,11 @@
 {
   "values": [
-    "arcanism:allotrope_gold_ingot"
+    "#arcanism:material/allotrope_gold/ingot",
+    "#arcanism:material/allotrope_gold/nugget",
+    "#arcanism:material/allotrope_gold/block",
+    "#arcanism:material/allotrope_gold/ore",
+    "#arcanism:material/allotrope_gold/raw",
+    "#arcanism:material/allotrope_gold/dust",
+    "#arcanism:material/allotrope_gold/plate"
   ]
 }

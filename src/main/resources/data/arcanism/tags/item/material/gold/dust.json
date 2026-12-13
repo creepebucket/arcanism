@@ -1,0 +1,9 @@
+{
+  "values": [
+    {
+      "id": "#c:dusts/gold",
+      "required": false
+    },
+    "arcanism:gold_dust"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "values": [
+    {
+      "id": "#c:storage_blocks/silver",
+      "required": false
+    },
+    "arcanism:silver_block"
+  ]
+}

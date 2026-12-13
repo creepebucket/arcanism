@@ -1,5 +1,11 @@
 {
   "values": [
-    "arcanism:silver_ingot"
+    "#arcanism:material/silver/ingot",
+    "#arcanism:material/silver/nugget",
+    "#arcanism:material/silver/block",
+    "#arcanism:material/silver/ore",
+    "#arcanism:material/silver/raw",
+    "#arcanism:material/silver/dust",
+    "#arcanism:material/silver/plate"
   ]
 }

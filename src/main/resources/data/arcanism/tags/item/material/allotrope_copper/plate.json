@@ -1,0 +1,9 @@
+{
+  "values": [
+    {
+      "id": "#c:plates/allotrope_copper",
+      "required": false
+    },
+    "arcanism:allotrope_copper_plate"
+  ]
+}

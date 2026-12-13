@@ -1,5 +1,9 @@
 {
   "values": [
-    "minecraft:diamond"
+    "minecraft:diamond",
+    {
+      "id": "#c:gems/diamond",
+      "required": false
+    }
   ]
 }

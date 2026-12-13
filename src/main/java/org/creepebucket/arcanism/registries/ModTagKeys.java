@@ -17,9 +17,6 @@ public class ModTagKeys {
     public static final TagKey<Item> SPELL_MOD = ItemTags.create(Identifier.fromNamespaceAndPath(MODID, "spell/modifier"));
 
     // 材质标签：数据表按材质注册，同材质物品自动继承属性
-    public static final TagKey<Item> MATERIAL_IRON = ItemTags.create(Identifier.fromNamespaceAndPath(MODID, "material/iron"));
-    public static final TagKey<Item> MATERIAL_COPPER = ItemTags.create(Identifier.fromNamespaceAndPath(MODID, "material/copper"));
-    public static final TagKey<Item> MATERIAL_GOLD = ItemTags.create(Identifier.fromNamespaceAndPath(MODID, "material/gold"));
     public static final TagKey<Item> MATERIAL_WATER = ItemTags.create(Identifier.fromNamespaceAndPath(MODID, "material/water"));
     public static final TagKey<Item> MATERIAL_ANCIENT_DEBRIS = ItemTags.create(Identifier.fromNamespaceAndPath(MODID, "material/ancient_debris"));
     public static final TagKey<Item> MATERIAL_DIAMOND = ItemTags.create(Identifier.fromNamespaceAndPath(MODID, "material/diamond"));

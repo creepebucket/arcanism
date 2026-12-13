@@ -1,0 +1,11 @@
+// 26.1.2	2026-12-13T18:55:50.1632735	Loot Tables
+6ae6f9c7b00a97782b7f94dfd32a55bf0cd232f3 data/arcanism/loot_table/blocks/allotrope_copper_block.json
+89c99de650e9e9537fb8c57a641e730985ee1bcf data/arcanism/loot_table/blocks/allotrope_copper_ore.json
+fc76dfdf15b22daa82789141e0eb29e1409c50af data/arcanism/loot_table/blocks/allotrope_gold_block.json
+65f21b64397229b87e8fbb6fa120b78bd3ba5e8e data/arcanism/loot_table/blocks/allotrope_gold_ore.json
+3a686b568b1bcabd58d8efadf0c1958be6991eeb data/arcanism/loot_table/blocks/allotrope_iron_block.json
+1aef792d21aa9c266b1f319188f6b4166e34ead8 data/arcanism/loot_table/blocks/allotrope_iron_ore.json
+59a70bc39eef7e1619c85d331794b8dc97648ae9 data/arcanism/loot_table/blocks/allotrope_silver_block.json
+b8ddac2a43860b0d3d82a4a6665879632cb4dcae data/arcanism/loot_table/blocks/allotrope_silver_ore.json
+231c9d38f4b3aa82be5f75b0fb788f017ace2b46 data/arcanism/loot_table/blocks/silver_block.json
+8fb4234a8e2b38e3da5de8cc8e12d031fc7ccf41 data/arcanism/loot_table/blocks/silver_ore.json

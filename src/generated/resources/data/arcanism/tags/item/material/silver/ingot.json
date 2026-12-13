@@ -1,5 +1,9 @@
 {
   "values": [
+    {
+      "id": "#c:ingots/silver",
+      "required": false
+    },
     "arcanism:silver_ingot"
   ]
 }

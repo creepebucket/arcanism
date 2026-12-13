@@ -1,0 +1,9 @@
+{
+  "values": [
+    {
+      "id": "#c:dusts/copper",
+      "required": false
+    },
+    "arcanism:copper_dust"
+  ]
+}

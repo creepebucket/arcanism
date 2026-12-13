@@ -1,0 +1,9 @@
+{
+  "values": [
+    {
+      "id": "#c:plates/iron",
+      "required": false
+    },
+    "arcanism:iron_plate"
+  ]
+}

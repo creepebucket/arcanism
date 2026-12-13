@@ -1,0 +1,9 @@
+{
+  "values": [
+    {
+      "id": "#c:raw_materials/silver",
+      "required": false
+    },
+    "arcanism:silver_raw"
+  ]
+}

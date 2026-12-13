@@ -1,0 +1,9 @@
+{
+  "values": [
+    {
+      "id": "#c:dusts/allotrope_gold",
+      "required": false
+    },
+    "arcanism:allotrope_gold_dust"
+  ]
+}

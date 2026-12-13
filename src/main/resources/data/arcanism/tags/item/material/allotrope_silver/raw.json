@@ -1,0 +1,9 @@
+{
+  "values": [
+    {
+      "id": "#c:raw_materials/allotrope_silver",
+      "required": false
+    },
+    "arcanism:allotrope_silver_raw"
+  ]
+}

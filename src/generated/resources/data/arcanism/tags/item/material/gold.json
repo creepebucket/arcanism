@@ -1,5 +1,11 @@
 {
   "values": [
-    "minecraft:gold_ingot"
+    "#arcanism:material/gold/ingot",
+    "#arcanism:material/gold/nugget",
+    "#arcanism:material/gold/block",
+    "#arcanism:material/gold/ore",
+    "#arcanism:material/gold/raw",
+    "#arcanism:material/gold/dust",
+    "#arcanism:material/gold/plate"
   ]
 }

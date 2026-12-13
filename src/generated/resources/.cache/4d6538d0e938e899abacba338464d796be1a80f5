@@ -1,1 +1,31 @@
-// 26.1.2	2026-08-13T22:50:49.528521674	Tags for minecraft:block mod id arcanism
+// 26.1.2	2026-12-13T19:07:04.908464924	Tags for minecraft:block mod id arcanism
+1aa30cf73c6b1e48c87640844496577d2afe0f41 data/arcanism/tags/block/material/allotrope_copper/block.json
+95a41286d283dce9d01f1a059e8ee99acfe22d0e data/arcanism/tags/block/material/allotrope_copper/ore.json
+0554f0e3745610e23dbdf4f96b4cf2ee5cff34b1 data/arcanism/tags/block/material/allotrope_gold/block.json
+89c89df5ec0eb2c5f5ad7cde12d059af5e9efc44 data/arcanism/tags/block/material/allotrope_gold/ore.json
+afb5c3e17b47f5c0c0aba14c5c520932ee6bf073 data/arcanism/tags/block/material/allotrope_iron/block.json
+c3c09e430e4eca98b6e87e63cd5b9666f3ca2d6c data/arcanism/tags/block/material/allotrope_iron/ore.json
+242783954f64a97a950bc31836a9100d392a91c5 data/arcanism/tags/block/material/allotrope_silver/block.json
+5abe49a9abfcc46fb3f1eb4daa261abd761b82df data/arcanism/tags/block/material/allotrope_silver/ore.json
+750a4f749b44342e5928c411c2cf25cd193d7f83 data/arcanism/tags/block/material/copper/block.json
+344ce508f0b5abd30739d8988a60f4afec3ff79e data/arcanism/tags/block/material/copper/ore.json
+f825e09d68987da73c5beaa400344f41bc56d2fa data/arcanism/tags/block/material/gold/block.json
+72f370b2068c466b4c941906e65f748d8d8bd3ec data/arcanism/tags/block/material/gold/ore.json
+b32f17f33e14c987fb8ddef8d1d61e122740896f data/arcanism/tags/block/material/iron/block.json
+8eaabb9ddbb9550704b2235f461645469fdb4ef0 data/arcanism/tags/block/material/iron/ore.json
+cd17ef79f24b9985bdd1231a2da9feb3757680a0 data/arcanism/tags/block/material/silver/block.json
+bce9e59066dc636b5fb7e5e157bc2379c91f22c2 data/arcanism/tags/block/material/silver/ore.json
+52c679d827fec433716f2adf2df5fd976d9794a9 data/c/tags/block/ores.json
+5550cd11633880f8680d866a7e8ae4dc293f5261 data/c/tags/block/ores/allotrope_copper.json
+03cd145ddab77f8e7a488330e05eaf7ce669b406 data/c/tags/block/ores/allotrope_gold.json
+1cb4af84c9bd4e01a5f590e7564151da3a33ea62 data/c/tags/block/ores/allotrope_iron.json
+16a0ae3ae25fb7a702a4149df593f6f4f62806dc data/c/tags/block/ores/allotrope_silver.json
+d2e6c29dd8eec1e8e38702637e870dedf28e67ea data/c/tags/block/ores/silver.json
+c7df48ee032b6540107ea7c22cbbe4d826685d2d data/c/tags/block/storage_blocks.json
+5d9cb0dfba543bc166665c6f0baade39f528b309 data/c/tags/block/storage_blocks/allotrope_copper.json
+b3f7834381ec5c6bd7792c7e3c199524166f1c5e data/c/tags/block/storage_blocks/allotrope_gold.json
+b96077a46812a2acf8c24dd72525ee68426850d4 data/c/tags/block/storage_blocks/allotrope_iron.json
+49c26154e696488c7c236cafe5cdbc09147fc4cf data/c/tags/block/storage_blocks/allotrope_silver.json
+31ecd451ee312c2d23b86ff05e96bcbed371ded2 data/c/tags/block/storage_blocks/silver.json
+560b424025fc3a9905e57db6c502d993c134b801 data/minecraft/tags/block/mineable/pickaxe.json
+560b424025fc3a9905e57db6c502d993c134b801 data/minecraft/tags/block/needs_iron_tool.json

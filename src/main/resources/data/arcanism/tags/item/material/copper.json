@@ -1,5 +1,11 @@
 {
   "values": [
-    "minecraft:copper_ingot"
+    "#arcanism:material/copper/ingot",
+    "#arcanism:material/copper/nugget",
+    "#arcanism:material/copper/block",
+    "#arcanism:material/copper/ore",
+    "#arcanism:material/copper/raw",
+    "#arcanism:material/copper/dust",
+    "#arcanism:material/copper/plate"
   ]
 }

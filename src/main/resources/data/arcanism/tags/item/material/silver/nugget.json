@@ -1,0 +1,9 @@
+{
+  "values": [
+    {
+      "id": "#c:nuggets/silver",
+      "required": false
+    },
+    "arcanism:silver_nugget"
+  ]
+}

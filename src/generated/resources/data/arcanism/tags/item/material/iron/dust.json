@@ -1,0 +1,9 @@
+{
+  "values": [
+    {
+      "id": "#c:dusts/iron",
+      "required": false
+    },
+    "arcanism:iron_dust"
+  ]
+}

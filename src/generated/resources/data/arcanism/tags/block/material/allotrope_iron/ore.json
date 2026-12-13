@@ -1,0 +1,9 @@
+{
+  "values": [
+    {
+      "id": "#c:ores/allotrope_iron",
+      "required": false
+    },
+    "arcanism:allotrope_iron_ore"
+  ]
+}
