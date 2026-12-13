@@ -5,7 +5,7 @@ import net.minecraft.resources.Identifier;
 import net.minecraft.world.item.Item;
 import net.neoforged.neoforge.registries.datamaps.DataMapType;
 import net.neoforged.neoforge.registries.datamaps.RegisterDataMapTypesEvent;
-import org.creepebucket.arcanism.materials.MaterialStats;
+import org.creepebucket.arcanism.data.materials.MaterialStats;
 
 import static org.creepebucket.arcanism.Arcanism.MODID;
 

@@ -1,11 +1,11 @@
 package org.creepebucket.arcanism.data;
 
 import net.neoforged.neoforge.data.event.GatherDataEvent;
+import org.creepebucket.arcanism.data.materials.MaterialStatsProvider;
 import org.creepebucket.arcanism.mananet.machines.consumer.liquid_heater.LiquidHeaterRecipies;
 import org.creepebucket.arcanism.mananet.machines.generator.heat_exchanger.HeatExchangerRecipies;
 import org.creepebucket.arcanism.mananet.machines.generator.pressure_relief_valve.PressureReliefValveRecipies;
 import org.creepebucket.arcanism.mananet.machines.generator.steam_turbine.SteamTurbineRecipies;
-import org.creepebucket.arcanism.materials.MaterialStatsProvider;
 import org.creepebucket.arcanism.registries.ModBlockTagProvider;
 import org.creepebucket.arcanism.registries.ModItemTagProvider;
 

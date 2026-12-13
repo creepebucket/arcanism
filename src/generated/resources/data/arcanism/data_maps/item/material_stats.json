@@ -1,6 +1,6 @@
 {
   "values": {
-    "arcanism:isotope_copper_ingot": {
+    "#arcanism:material/allotrope_copper": {
       "mana_capacity": {
         "momentum": 3.0E8,
         "pressure": 2.0E8,
@@ -15,7 +15,7 @@
       },
       "tier": 3
     },
-    "arcanism:isotope_gold_ingot": {
+    "#arcanism:material/allotrope_gold": {
       "mana_capacity": {
         "momentum": 1.55E9,
         "pressure": 3.0E8,
@@ -30,7 +30,7 @@
       },
       "tier": 3
     },
-    "arcanism:isotope_iron_ingot": {
+    "#arcanism:material/allotrope_iron": {
       "mana_capacity": {
         "momentum": 3.0E8,
         "pressure": 1.6E9,
@@ -45,7 +45,7 @@
       },
       "tier": 3
     },
-    "arcanism:isotope_silver_ingot": {
+    "#arcanism:material/allotrope_silver": {
       "mana_capacity": {
         "momentum": 2.0E8,
         "pressure": 2.0E8,
@@ -60,22 +60,7 @@
       },
       "tier": 3
     },
-    "arcanism:silver_ingot": {
-      "mana_capacity": {
-        "momentum": 6.0E8,
-        "pressure": 5.0E8,
-        "radiation": 1.0E9,
-        "temperature": 6.0E8
-      },
-      "mana_conductivity": {
-        "momentum": 400.0,
-        "pressure": 450.0,
-        "radiation": 210.0,
-        "temperature": 400.0
-      },
-      "tier": 2
-    },
-    "minecraft:ancient_debris": {
+    "#arcanism:material/ancient_debris": {
       "mana_capacity": {
         "momentum": 2000000.0,
         "pressure": 2000000.0,
@@ -90,7 +75,7 @@
       },
       "tier": 3
     },
-    "minecraft:copper_ingot": {
+    "#arcanism:material/copper": {
       "mana_capacity": {
         "momentum": 6.0E8,
         "pressure": 6.0E8,
@@ -105,7 +90,7 @@
       },
       "tier": 1
     },
-    "minecraft:diamond": {
+    "#arcanism:material/diamond": {
       "mana_capacity": {
         "momentum": 400.0,
         "pressure": 400.0,
@@ -120,7 +105,7 @@
       },
       "tier": 3
     },
-    "minecraft:gold_ingot": {
+    "#arcanism:material/gold": {
       "mana_capacity": {
         "momentum": 1.0E9,
         "pressure": 5.0E8,
@@ -135,7 +120,7 @@
       },
       "tier": 2
     },
-    "minecraft:iron_ingot": {
+    "#arcanism:material/iron": {
       "mana_capacity": {
         "momentum": 7.0E8,
         "pressure": 9.0E8,
@@ -150,22 +135,22 @@
       },
       "tier": 1
     },
-    "minecraft:potion": {
+    "#arcanism:material/silver": {
       "mana_capacity": {
-        "momentum": 1.4E7,
-        "pressure": 2.0E7,
-        "radiation": 4000000.0,
-        "temperature": 3.0E7
+        "momentum": 6.0E8,
+        "pressure": 5.0E8,
+        "radiation": 1.0E9,
+        "temperature": 6.0E8
       },
       "mana_conductivity": {
-        "momentum": 35.714,
-        "pressure": 25.0,
-        "radiation": 125.0,
-        "temperature": 16.667
+        "momentum": 400.0,
+        "pressure": 450.0,
+        "radiation": 210.0,
+        "temperature": 400.0
       },
-      "tier": 1
+      "tier": 2
     },
-    "minecraft:water_bucket": {
+    "#arcanism:material/water": {
       "mana_capacity": {
         "momentum": 1.4E7,
         "pressure": 2.0E7,

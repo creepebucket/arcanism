@@ -6,12 +6,11 @@ import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.ModContainer;
 import net.neoforged.fml.common.Mod;
 import net.neoforged.fml.loading.FMLEnvironment;
-import net.neoforged.neoforge.common.world.chunk.RegisterTicketControllersEvent;
-import net.neoforged.neoforge.common.world.chunk.TicketController;
 import net.neoforged.neoforge.client.gui.ConfigurationScreen;
 import net.neoforged.neoforge.client.gui.IConfigScreenFactory;
+import net.neoforged.neoforge.common.world.chunk.RegisterTicketControllersEvent;
+import net.neoforged.neoforge.common.world.chunk.TicketController;
 import org.creepebucket.arcanism.client.ClientEventHandler;
-
 import org.creepebucket.arcanism.data.ModDataGenerators;
 import org.creepebucket.arcanism.events.CapabilityHandler;
 import org.creepebucket.arcanism.registries.*;
@@ -25,8 +24,8 @@ public class Arcanism {
     public Arcanism(IEventBus modEventBus, ModContainer modContainer) {
 		modContainer.registerConfig(net.neoforged.fml.config.ModConfig.Type.COMMON, ModConfig.CONFIG_SPEC);
 
+		ModMaterials.register(modEventBus);
 		ModItems.register(modEventBus);
-		ModMaterialItems.register(modEventBus);
 		ModBlocks.register(modEventBus);
 		ModFluids.register(modEventBus);
 		MananetNodeBlocks.register(modEventBus);

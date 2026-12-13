@@ -3,14 +3,23 @@ package org.creepebucket.arcanism.registries;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.PackOutput;
 import net.minecraft.data.tags.TagsProvider;
+import net.minecraft.tags.TagKey;
+import net.minecraft.world.item.Item;
+import net.minecraft.world.item.Items;
 import net.minecraft.world.level.block.Block;
 import net.neoforged.neoforge.common.data.ItemTagsProvider;
+import net.neoforged.neoforge.registries.DeferredItem;
 
+import java.util.HashMap;
+import java.util.List;
+import java.util.Map;
 import java.util.concurrent.CompletableFuture;
 
 import static org.creepebucket.arcanism.Arcanism.MODID;
 
 public class ModItemTagProvider extends ItemTagsProvider {
+    public static Map<TagKey<Item>, List<DeferredItem<? extends Item>>> taggingQueue = new HashMap<>();
+
     public ModItemTagProvider(PackOutput output, CompletableFuture<HolderLookup.Provider> lookupProvider) {
         super(output, lookupProvider, MODID);
     }
@@ -49,5 +58,16 @@ public class ModItemTagProvider extends ItemTagsProvider {
         if (hasAdjust || hasCompute || hasControl) {
             spellRoot.addTag(ModTagKeys.SPELL_MOD);
         }
+
+        // 添加队列中的标签
+        for (var i : taggingQueue.entrySet()) this.tag(i.getKey()).add(i.getValue().stream().map(DeferredItem::get).toArray(Item[]::new));
+
+        // 原版物品的材质绑定
+        this.tag(ModTagKeys.MATERIAL_IRON).add(Items.IRON_INGOT);
+        this.tag(ModTagKeys.MATERIAL_COPPER).add(Items.COPPER_INGOT);
+        this.tag(ModTagKeys.MATERIAL_GOLD).add(Items.GOLD_INGOT);
+        this.tag(ModTagKeys.MATERIAL_WATER).add(Items.WATER_BUCKET, Items.POTION);
+        this.tag(ModTagKeys.MATERIAL_ANCIENT_DEBRIS).add(Items.ANCIENT_DEBRIS);
+        this.tag(ModTagKeys.MATERIAL_DIAMOND).add(Items.DIAMOND);
     }
 }
