@@ -65,7 +65,7 @@ public class NumberInputWidget extends Widget implements Lifecycle, Tickable {
             var clamped = Math.clamp(d, min, max);
             if (clamped != num.get()) num.set(clamped);
             if (clamped != d) inputBox.box.setValue(String.valueOf(clamped));
-            inputBox.bgColor(bgColor()).tooltip(null);
+            inputBox.tooltip(null);
         } catch (NumberFormatException e) {
             if (!inputBox.box.getValue().isEmpty() && !inputBox.box.getValue().equals("-")) {
                 inputBox.box.setValue(String.valueOf(num.get()));

@@ -40,17 +40,17 @@ public class ColorThemePlugin extends BasePlugin {
         var dy = new SmoothedValue(-126);
 
         bar.addChild(new TextureWidget(ZERO, Identifier.fromNamespaceAndPath(MODID, "textures/gui/icons/adjust_spell.png"), fromTopLeft(16, 16))
-                .dy(dy).color(screen.mainColor));
-        bar.addChild(new TextWidget(fromTopLeft(16, 3), Component.translatable("gui.arcanism.wand.theme.title")).color(screen.textColor).dy(dy));
+                .dy(dy));
+        bar.addChild(new TextWidget(fromTopLeft(16, 3), Component.translatable("gui.arcanism.wand.theme.title")).dy(dy));
 
-        bar.addChild(new TextWidget(fromTopLeft(0, 20), Component.translatable("gui.arcanism.wand.theme.main")).color(screen.textColor).dy(dy));
-        main = (WandWidgets.ColorSelectionWidget) bar.addChild(new WandWidgets.ColorSelectionWidget(fromTopLeft(0, 30), screen.mainColor).dy(dy).color(screen.mainColor));
+        bar.addChild(new TextWidget(fromTopLeft(0, 20), Component.translatable("gui.arcanism.wand.theme.main")).dy(dy));
+        main = (WandWidgets.ColorSelectionWidget) bar.addChild(new WandWidgets.ColorSelectionWidget(fromTopLeft(0, 30), screen.mainColor).dy(dy));
 
-        bar.addChild(new TextWidget(fromTopLeft(0, 49), Component.translatable("gui.arcanism.wand.theme.background")).color(screen.textColor).dy(dy));
-        bg = (WandWidgets.ColorSelectionWidget) bar.addChild(new WandWidgets.ColorSelectionWidget(fromTopLeft(0, 59), screen.bgColor).dy(dy).color(screen.mainColor));
+        bar.addChild(new TextWidget(fromTopLeft(0, 49), Component.translatable("gui.arcanism.wand.theme.background")).dy(dy));
+        bg = (WandWidgets.ColorSelectionWidget) bar.addChild(new WandWidgets.ColorSelectionWidget(fromTopLeft(0, 59), screen.bgColor).dy(dy));
 
-        bar.addChild(new TextWidget(fromTopLeft(0, 78), Component.translatable("gui.arcanism.wand.theme.text")).color(screen.textColor).dy(dy));
-        text = (WandWidgets.ColorSelectionWidget) bar.addChild(new WandWidgets.ColorSelectionWidget(fromTopLeft(0, 88), screen.textColor).dy(dy).color(screen.mainColor));
+        bar.addChild(new TextWidget(fromTopLeft(0, 78), Component.translatable("gui.arcanism.wand.theme.text")).dy(dy));
+        text = (WandWidgets.ColorSelectionWidget) bar.addChild(new WandWidgets.ColorSelectionWidget(fromTopLeft(0, 88), screen.textColor).dy(dy));
 
         bar.addChild(new TextButtonWidget(fromTopLeft(0, 110), fromTopLeft(100, 16), Component.translatable("gui.arcanism.wand.theme.reload"),
                 () -> {
@@ -60,12 +60,12 @@ public class ColorThemePlugin extends BasePlugin {
 
                     screen.root.children = new ArrayList<>();
                     screen.init();
-                }).dy(dy).mainColor(screen.mainColor).bgColor(screen.bgColor).textColor(screen.textColor));
+                }).dy(dy));
 
         bar.addChild(new RectangleButtonWidget(fromTopLeft(0, 127), fromTopLeft(100, 5), () -> {
             if (dy.get() != 7) dy.set(7);
             else dy.set(-126);
-        }).mainColor(new Color(screen.mainColor.toArgbWithAlphaMult(0.5))).bgColor(screen.bgColor).dy(dy));
+        }).mainColor(new Color(screen.mainColor.toArgbWithAlphaMult(0.5))).dy(dy));
     }
 
     @Override

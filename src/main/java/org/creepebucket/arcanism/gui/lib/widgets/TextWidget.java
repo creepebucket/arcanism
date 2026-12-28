@@ -11,8 +11,8 @@ import org.creepebucket.arcanism.gui.lib.api.Widget;
 import org.creepebucket.arcanism.gui.lib.api.widgets.Renderable;
 import org.joml.Matrix3x2fStack;
 
-
-import static org.creepebucket.arcanism.gui.lib.api.Coordinate.*;
+import static org.creepebucket.arcanism.gui.lib.api.Coordinate.ZERO;
+import static org.creepebucket.arcanism.gui.lib.api.Coordinate.fromTopLeft;
 
 /**
  * 文本控件：在指定坐标渲染动态文本。
@@ -74,7 +74,8 @@ public class TextWidget extends Widget implements Renderable {
         float scaled = (float) scale;
         float x = menuX();
         float y = menuY();
-        drawScaledString(graphics, font, text, x, y, scaled, mainColorInt(), shadow);
+        // 在外部指定文本颜色, 内部不需要主动指定主颜色, 优先用文本颜色
+        drawScaledString(graphics, font, text, x, y, scaled, originalMainColor != null ? mainColorInt() : textColorInt(), shadow);
     }
 
     public static void drawScaledString(GuiGraphicsExtractor guiGraphics, Font font, Component text, float x, float y, float scale, int color, boolean dropShadow) {

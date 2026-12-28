@@ -54,8 +54,8 @@ public class SwitchWidget extends Widget implements Renderable, Clickable, Lifec
 
     @Override
     public void onInitialize() {
-        addChild(new TextWidget(custom(0.25, 1, 0.5, 1), text1).scaled(Math.max(1, Math.floor((double) h() / 11))).mainColor(textColor()).centerAlign().centerAlignY());
-        addChild(new TextWidget(custom(0.75, 1, 0.5, 1), text2).scaled(Math.max(1, Math.floor((double) h() / 11))).mainColor(textColor()).centerAlign().centerAlignY());
+        addChild(new TextWidget(custom(0.25, 1, 0.5, 1), text1).scaled(Math.max(1, Math.floor((double) h() / 11))).centerAlign().centerAlignY());
+        addChild(new TextWidget(custom(0.75, 1, 0.5, 1), text2).scaled(Math.max(1, Math.floor((double) h() / 11))).centerAlign().centerAlignY());
         rectDx.set(pressed ? (double) w() / 2 : 0);
     }
 

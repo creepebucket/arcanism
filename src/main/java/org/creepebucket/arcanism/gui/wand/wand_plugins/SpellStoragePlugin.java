@@ -44,7 +44,7 @@ public class SpellStoragePlugin extends BasePlugin {
             var storage = (WandWidgets.SpellStorageWidget) new WandWidgets.SpellStorageWidget(screen.getMenu().spellStoreSlots,
                     new Coordinate((w, h) -> (w - spellCountCanFit * 16) / 2 + 53 + finalI * 16, (w, h) -> h - 115),
                     i, screen.getMenu().storedSpellsEditHook, screen.getMenu().clearSpellsHook, screen.storageSlots, screen.getMenu().currentSpellId)
-                    .dx(storageDx).mainColor(screen.mainColor).textColor(screen.textColor).bgColor(screen.bgColor);
+                    .dx(storageDx);
             screen.addWidget(storage);
             screen.storageSlots.add(storage);
         }
@@ -57,21 +57,21 @@ public class SpellStoragePlugin extends BasePlugin {
         leftShift = screen.addWidget(new ImageButtonWidget(fromBottomLeft(94, -115), fromTopLeft(32, 16),
                 Identifier.fromNamespaceAndPath(MODID, "textures/gui/ui/stright_end_bar_left.png"), Identifier.fromNamespaceAndPath(MODID, "textures/gui/ui/stright_end_bar_left.png"),
                 () -> storageDx.set(Math.clamp(storageDx.get() + 80, targetMin, 0)))
-                .tooltip(Component.translatable("gui.arcanism.wand.spells.left_shift")).color(screen.mainColor));
+                .tooltip(Component.translatable("gui.arcanism.wand.spells.left_shift")));
         rightShift = screen.addWidget(new ImageButtonWidget(fromBottomRight(-30, -115), fromTopLeft(32, 16),
                 Identifier.fromNamespaceAndPath(MODID, "textures/gui/ui/stright_end_bar_right.png"), Identifier.fromNamespaceAndPath(MODID, "textures/gui/ui/stright_end_bar_right.png"),
                 () -> storageDx.set(Math.clamp(storageDx.get() - 80, targetMin, 0)))
-                .tooltip(Component.translatable("gui.arcanism.wand.spells.right_shift")).color(screen.mainColor));
+                .tooltip(Component.translatable("gui.arcanism.wand.spells.right_shift")));
 
         // 滚动条
         scrollBar = screen.addWidget(new ScrollbarWidget(fromBottomLeft(96, -112 + 15), fromTopRight(-96, 4),
-                fromTopLeft(targetMin, 0), storageDx, "X").mainColor(screen.mainColor));
+                fromTopLeft(targetMin, 0), storageDx, "X"));
 
         // 滚轮区域
         scroll = screen.addWidget(new ScrollRegionWidget(fromBottomLeft(94, -113), fromTopLeft(999, 16), fromTopLeft(targetMin, 0), 80, storageDx));
 
-        invTopBound = screen.addWidget(new RectangleWidget(fromBottomLeft(95, -76 - 16), fromTopRight(0, 2)).color(screen.mainColor));
-        invRightBound = screen.addWidget(new RectangleWidget(fromBottomLeft(95 + 18 * 9 + 2, -76 - 16), fromTopLeft(2, 92)).color(screen.mainColor));
+        invTopBound = screen.addWidget(new RectangleWidget(fromBottomLeft(95, -76 - 16), fromTopRight(0, 2)).mainColor(screen.mainColor));
+        invRightBound = screen.addWidget(new RectangleWidget(fromBottomLeft(95 + 18 * 9 + 2, -76 - 16), fromTopLeft(2, 92)).mainColor(screen.mainColor));
 
         double t = 0;
 

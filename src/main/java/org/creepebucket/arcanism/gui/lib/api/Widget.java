@@ -265,8 +265,8 @@ public abstract class Widget {
         return this;
     }
 
-    public Widget testColor(int color) {
-            return textColor(new Color(color));
+    public Widget textColor(int color) {
+        return textColor(new Color(color));
     }
 
     @SuppressWarnings("unchecked")
@@ -278,8 +278,16 @@ public abstract class Widget {
         return mainColor(color).textColor(color);
     }
 
+    public Widget color(int color) {
+        return color(new Color(color));
+    }
+
     public Widget allColor(Color color) {
         return mainColor(color).textColor(color).bgColor(color);
+    }
+
+    public Widget allColor(int color) {
+        return allColor(new Color(color));
     }
 
     public Widget addClickBehavior(Runnable r) {

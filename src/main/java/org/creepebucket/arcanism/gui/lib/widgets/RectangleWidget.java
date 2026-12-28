@@ -13,6 +13,8 @@ public class RectangleWidget extends Widget implements Renderable {
 
     @Override
     public void render(GuiGraphicsExtractor graphics, int mouseX, int mouseY, float partialTick) {
-        graphics.fill(left(), top(), right(), bottom(), mainColorInt());
+
+        // 通常矩形作为背景使用, 在这种情况自动选择背景色
+        graphics.fill(left(), top(), right(), bottom(), originalMainColor != null ? mainColorInt() : bgColorInt());
     }
 }

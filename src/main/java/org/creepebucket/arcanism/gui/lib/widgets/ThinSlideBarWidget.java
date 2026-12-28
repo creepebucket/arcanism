@@ -34,7 +34,7 @@ public class ThinSlideBarWidget extends Widget implements Lifecycle, Clickable, 
     public void onInitialize() {
         filled = new SmoothedValue(value.get() * (w() - 2) / max);
 
-        addChild(new RectangleWidget(fromCenterRight(0, 0), fromTopRight(0, 1)).dw(filled.multiply(-1).minus(3)).rightAlign().mainColor(bgColor()));
+        addChild(new RectangleWidget(fromCenterRight(0, 0), fromTopRight(0, 1)).dw(filled.multiply(-1).minus(3)).rightAlign());
         addChild(new RectangleWidget(fromCenterLeft(0, 0), fromTopLeft(0, 1)).dw(filled));
         addChild(new OutlineWidget(fromCenterLeft(0, -1), fromTopLeft(3, 3)).dx(filled));
     }

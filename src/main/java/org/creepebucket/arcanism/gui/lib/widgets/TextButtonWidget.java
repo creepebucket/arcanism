@@ -44,7 +44,7 @@ public class TextButtonWidget extends RectangleButtonWidget implements Lifecycle
         graphics.fill(left(), top(), left() + (int) (w() * pivot.get()), bottom(), mainColorInt());
         graphics.fill(left() + (int) (w() * pivot.get()), top(), right(), bottom(), bgColorInt());
 
-        textWidget.mainColor(textColor().mix(bgColor(), pivot.get())).bgColor(bgColor());
+        textWidget.textColor(textColor().mix(bgColor(), pivot.get()));
 
         pivot.doStep(((WidgetManager) screen).dt());
     }

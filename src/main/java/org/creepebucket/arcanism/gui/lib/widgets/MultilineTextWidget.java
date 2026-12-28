@@ -111,6 +111,7 @@ public class MultilineTextWidget extends TextWidget implements Lifecycle {
     public void render(GuiGraphicsExtractor graphics, int mouseX, int mouseY, float partialTick) {
         Font font = ClientUiContext.getFont();
         for (int i = 0; i < lines.size(); i++)
-            drawScaledString(graphics, font, lines.get(i), menuX(), menuY() + i * lineHeight * (float) scale, (float) scale, mainColorInt(), shadow);
+            // 在外部指定文本颜色, 内部不需要主动指定主颜色, 优先用文本颜色
+            drawScaledString(graphics, font, lines.get(i), menuX(), menuY() + i * lineHeight * (float) scale, (float) scale, originalMainColor != null ? mainColorInt() : textColorInt(), shadow);
     }
 }

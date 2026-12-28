@@ -323,9 +323,9 @@ public class MachineWidgets {
             super.onInitialize();
 
             addChild(new TextWidget(fromTopLeft(7, 39), Component.translatable("gui.arcanism.machine.label.machine_type")).bottomAlignY().applyTheme(LABEL_TEXT));
-            addChild(new TextWidget(fromTopLeft(7, 15), machineType).scaled(1.5));
+            addChild(new TextWidget(fromTopLeft(7, 15), machineType).scaled(1.5).textColor(mainColor()));
             addChild(new TextWidget(fromTopRight(-7, 39), Component.translatable("gui.arcanism.machine.label.mana_type")).rightAlign().bottomAlignY().applyTheme(LABEL_TEXT));
-            addChild(new TextWidget(fromTopRight(-7, 15), manaType).scaled(1.5).rightAlign());
+            addChild(new TextWidget(fromTopRight(-7, 15), manaType).scaled(1.5).rightAlign().textColor(mainColor()));
             addChild(new TextWidget(fromCenterBottom(0, -33), mainText1).centerAlign().bottomAlignY().mainColor(0xff7f7f7f));
             addChild(new TextWidget(fromCenterBottom(-72, -5), mainText2).noShadow().scaled(2).rightAlign().bottomAlignY().mainColor(0xffffffff));
             var unit = new TextSwitchWidget(fromCenterBottom(73, -5), fromTopLeft(26, 18), 2, this.unit);

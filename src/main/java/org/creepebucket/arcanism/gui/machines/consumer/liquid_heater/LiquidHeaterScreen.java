@@ -35,9 +35,9 @@ public class LiquidHeaterScreen extends MachineScreen<LiquidHeaterMenu> {
 
 		// 头
 		productionWindow.addChild(new TextWidget(fromTopLeft(7, 39), Component.translatable("gui.arcanism.machine.label.machine_type")).bottomAlignY().applyTheme(LABEL_TEXT));
-		productionWindow.addChild(new TextWidget(fromTopLeft(7, 15), Component.translatable("gui.arcanism.machine.type.liquid_heater")).scaled(1.5));
+		productionWindow.addChild(new TextWidget(fromTopLeft(7, 15), Component.translatable("gui.arcanism.machine.type.liquid_heater")).scaled(1.5).textColor(ModColors.MAIN_COLOR_T));
 		productionWindow.addChild(new TextWidget(fromTopRight(-7, 39), Component.translatable("gui.arcanism.machine.label.mana_type")).rightAlign().bottomAlignY().applyTheme(LABEL_TEXT));
-		productionWindow.addChild(new TextWidget(fromTopRight(-7, 15), Component.translatable("gui.arcanism.machine.mana_type.temperature")).scaled(1.5).rightAlign());
+		productionWindow.addChild(new TextWidget(fromTopRight(-7, 15), Component.translatable("gui.arcanism.machine.mana_type.temperature")).scaled(1.5).rightAlign().textColor(ModColors.MAIN_COLOR_T));
 
 		// 转换能量
 		productionWindow.addChild(new TextWidget(fromCenterBottom(0, -5), literal(">>>")).noShadow().scaled(3).bottomAlignY().centerAlign().mainColor(0x1fffffff));

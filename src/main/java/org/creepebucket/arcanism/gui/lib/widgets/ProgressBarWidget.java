@@ -55,10 +55,10 @@ public class ProgressBarWidget extends Widget implements Renderable, Lifecycle {
         ratioWidget.dx.set(targetX < 38 ? targetX + 39 : targetX);
 
         if (fillX < 38) {
-            textWidget.mainColor(mainColor().toArgbWithAlphaMult(0.2));
+            textWidget.textColor(mainColor().toArgbWithAlphaMult(0.2));
             ratioWidget.mainColor(mainColor().toArgbWithAlphaMult(0.2));
         } else {
-            textWidget.mainColor(0x9f000000);
+            textWidget.textColor(0x9f000000);
             ratioWidget.mainColor(0x9f000000);
         }
 

@@ -42,7 +42,7 @@ public class SpellPackerPlugin extends BasePlugin {
                     }
                     screen.getMenu().packSpellHook.trigger(screen.nameInputbox.box.getValue(), screen.descInputbox.box.getValue(), screen.textureInputbox.box.getValue());
                     screen.notificationWidget.addDebug(Component.translatable("gui.arcanism.wand.errors.export_successful"));
-                }).tooltip(Component.translatable("gui.arcanism.wand.inventory.export_to_packed_spell")).dy(packedSpellDy).color(screen.mainColor));
+                }).tooltip(Component.translatable("gui.arcanism.wand.inventory.export_to_packed_spell")).dy(packedSpellDy));
 
         bar.addChild(new ImageButtonWidget(fromTopLeft(48, 0), fromTopLeft(16, 16),
                 Identifier.fromNamespaceAndPath(MODID, "textures/gui/icons/export_to_wand.png"), Identifier.fromNamespaceAndPath(MODID, "textures/gui/icons/export_to_wand.png"),
@@ -56,7 +56,7 @@ public class SpellPackerPlugin extends BasePlugin {
                         widget.delta2X.speed = Minecraft.getInstance().getWindow().getGuiScaledWidth() * 1.2;
                     }
                     screen.notificationWidget.addDebug(Component.translatable("gui.arcanism.wand.errors.export_successful"));
-                }).tooltip(Component.translatable("gui.arcanism.wand.inventory.export_to_wand")).dy(packedSpellDy).color(screen.mainColor));
+                }).tooltip(Component.translatable("gui.arcanism.wand.inventory.export_to_wand")).dy(packedSpellDy));
 
         bar.addChild(new ImageButtonWidget(fromTopLeft(16, 0), fromTopLeft(16, 16),
                 Identifier.fromNamespaceAndPath(MODID, "textures/gui/icons/import_from_wand.png"), Identifier.fromNamespaceAndPath(MODID, "textures/gui/icons/import_from_wand.png"),
@@ -67,7 +67,7 @@ public class SpellPackerPlugin extends BasePlugin {
                     }
                     screen.getMenu().packSpellHook.trigger(screen.getMenu().packedSpellContainer.getItem(0).get(CUSTOM_NAME).getString(), screen.getMenu().packedSpellContainer.getItem(0).get(ModDataComponents.DESCRIPTION), screen.getMenu().packedSpellContainer.getItem(0).get(ModDataComponents.RESOURCE_LOCATION));
                     screen.notificationWidget.addDebug(Component.translatable("gui.arcanism.wand.errors.packing_successful"));
-                }).tooltip(Component.translatable("gui.arcanism.wand.inventory.import_from_wand")).dy(packedSpellDy).color(screen.mainColor));
+                }).tooltip(Component.translatable("gui.arcanism.wand.inventory.import_from_wand")).dy(packedSpellDy));
 
         bar.addChild(new ImageButtonWidget(fromTopLeft(0, 0), fromTopLeft(16, 16),
                 Identifier.fromNamespaceAndPath(MODID, "textures/gui/icons/add_to_supply.png"), Identifier.fromNamespaceAndPath(MODID, "textures/gui/icons/add_to_supply.png"),
@@ -78,34 +78,34 @@ public class SpellPackerPlugin extends BasePlugin {
                     }
                     screen.getMenu().packAndSupplyHook.trigger(screen.nameInputbox.box.getValue(), screen.descInputbox.box.getValue(), screen.textureInputbox.box.getValue());
                     screen.notificationWidget.addDebug(Component.translatable("gui.arcanism.wand.errors.packing_successful"));
-                }).tooltip(Component.translatable("gui.arcanism.wand.inventory.add_to_supply")).dy(packedSpellDy).color(screen.mainColor));
+                }).tooltip(Component.translatable("gui.arcanism.wand.inventory.add_to_supply")).dy(packedSpellDy));
 
         bar.addChild(new SlotWidget(screen.getMenu().packedSpellSlots.get(0), fromTopLeft(32, 0)).dy(packedSpellDy));
-        bar.addChild(new RectangleWidget(fromTopLeft(33, 1), fromTopLeft(14, 14)).color(screen.bgColor).dy(packedSpellDy));
+        bar.addChild(new RectangleWidget(fromTopLeft(33, 1), fromTopLeft(14, 14)).dy(packedSpellDy));
 
         screen.nameInputbox = ((InputBoxWidget) new InputBoxWidget(fromTopLeft(0, 32), fromTopLeft(80, 16),
-                Component.translatable("gui.arcanism.wand.inventory.packed_spell_name_example").getString(), 1024).dy(packedSpellDy).bgColor(screen.bgColor).mainColor(new Color(0)).textColor(screen.textColor)).extendWhenFocus(220, -220);
+                Component.translatable("gui.arcanism.wand.inventory.packed_spell_name_example").getString(), 1024).dy(packedSpellDy).mainColor(new Color(0))).extendWhenFocus(220, -220);
         screen.descInputbox = ((InputBoxWidget) new InputBoxWidget(fromTopLeft(0, 64), fromTopLeft(80, 16),
-                Component.translatable("gui.arcanism.wand.inventory.packed_spell_desc_example").getString(), 1024).dy(packedSpellDy).bgColor(screen.bgColor).mainColor(new Color(0)).textColor(screen.textColor)).extendWhenFocus(220, -220);
+                Component.translatable("gui.arcanism.wand.inventory.packed_spell_desc_example").getString(), 1024).dy(packedSpellDy).mainColor(new Color(0))).extendWhenFocus(220, -220);
         screen.textureInputbox = ((InputBoxWidget) new InputBoxWidget(fromTopLeft(0, 96), fromTopLeft(80, 16),
-                Component.translatable("gui.arcanism.wand.inventory.packed_spell_texture_example").getString(), 1024).dy(packedSpellDy).bgColor(screen.bgColor).mainColor(new Color(0)).textColor(screen.textColor)).extendWhenFocus(220, -220);
+                Component.translatable("gui.arcanism.wand.inventory.packed_spell_texture_example").getString(), 1024).dy(packedSpellDy).mainColor(new Color(0))).extendWhenFocus(220, -220);
 
         bar.addChild(screen.nameInputbox);
         bar.addChild(screen.descInputbox);
         bar.addChild(screen.textureInputbox);
 
-        bar.addChild(new TextureWidget(fromTopLeft(0, 16), Identifier.fromNamespaceAndPath(MODID, "textures/gui/icons/nametag.png"), fromTopLeft(16, 16)).dy(packedSpellDy).color(screen.mainColor));
-        bar.addChild(new TextureWidget(fromTopLeft(0, 48), Identifier.fromNamespaceAndPath(MODID, "textures/gui/icons/description.png"), fromTopLeft(16, 16)).dy(packedSpellDy).color(screen.mainColor));
-        bar.addChild(new TextureWidget(fromTopLeft(0, 80), Identifier.fromNamespaceAndPath(MODID, "textures/gui/icons/directory.png"), fromTopLeft(16, 16)).dy(packedSpellDy).color(screen.mainColor));
+        bar.addChild(new TextureWidget(fromTopLeft(0, 16), Identifier.fromNamespaceAndPath(MODID, "textures/gui/icons/nametag.png"), fromTopLeft(16, 16)).dy(packedSpellDy));
+        bar.addChild(new TextureWidget(fromTopLeft(0, 48), Identifier.fromNamespaceAndPath(MODID, "textures/gui/icons/description.png"), fromTopLeft(16, 16)).dy(packedSpellDy));
+        bar.addChild(new TextureWidget(fromTopLeft(0, 80), Identifier.fromNamespaceAndPath(MODID, "textures/gui/icons/directory.png"), fromTopLeft(16, 16)).dy(packedSpellDy));
 
-        bar.addChild(new TextWidget(fromTopLeft(16, 20), Component.translatable("gui.arcanism.wand.inventory.packed_spell_name")).color(screen.textColor).dy(packedSpellDy));
-        bar.addChild(new TextWidget(fromTopLeft(16, 52), Component.translatable("gui.arcanism.wand.inventory.packed_spell_desc")).color(screen.textColor).dy(packedSpellDy));
-        bar.addChild(new TextWidget(fromTopLeft(16, 84), Component.translatable("gui.arcanism.wand.inventory.packed_spell_dir")).color(screen.textColor).dy(packedSpellDy));
+        bar.addChild(new TextWidget(fromTopLeft(16, 20), Component.translatable("gui.arcanism.wand.inventory.packed_spell_name")).dy(packedSpellDy));
+        bar.addChild(new TextWidget(fromTopLeft(16, 52), Component.translatable("gui.arcanism.wand.inventory.packed_spell_desc")).dy(packedSpellDy));
+        bar.addChild(new TextWidget(fromTopLeft(16, 84), Component.translatable("gui.arcanism.wand.inventory.packed_spell_dir")).dy(packedSpellDy));
 
         bar.addChild(new RectangleButtonWidget(fromTopLeft(0, 114), fromTopLeft(80, 5), () -> {
             if (packedSpellDy.get() != 7) packedSpellDy.set(7);
             else packedSpellDy.set(-113);
-        }).mainColor(new Color(screen.mainColor.toArgbWithAlphaMult(0.5))).bgColor(screen.bgColor).dy(packedSpellDy));
+        }).mainColor(new Color(screen.mainColor.toArgbWithAlphaMult(0.5))).dy(packedSpellDy));
     }
 
     @Override

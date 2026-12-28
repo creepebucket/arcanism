@@ -38,7 +38,7 @@ public class SpellSupplyPlugin extends BasePlugin {
     public void onAdd(WandScreen screen) {
 
         // 背景
-        background = screen.addWidget(new RectangleWidget(fromTopLeft(7, 0), fromBottomLeft(80, 0)).color(screen.bgColor));
+        background = screen.addWidget(new RectangleWidget(fromTopLeft(7, 0), fromBottomLeft(80, 0)));
 
         var slotIndex = screen.getMenu().supplySlotsStartIndex;
         var supplyDy = new SmoothedValue(0);
@@ -67,7 +67,7 @@ public class SpellSupplyPlugin extends BasePlugin {
                     .tooltip(Component.translatable(key))));
 
             // 子类别标题
-            scrollWidgets.add(new WandWidgets.WandSubCategoryWidget(fromTopLeft(dx + 8, categoryDy), key).dy(supplyDy).textColor(screen.textColor));
+            scrollWidgets.add(new WandWidgets.WandSubCategoryWidget(fromTopLeft(dx + 8, categoryDy), key).dy(supplyDy));
 
             // 法术
             for (int i = 0; i < subCategorySpells.size(); i++) {
@@ -93,7 +93,7 @@ public class SpellSupplyPlugin extends BasePlugin {
                 new Coordinate((w, h) -> 0, (w, h) -> (h - 1 - h / (spells.size() + 1))),
                 new Coordinate((w, h) -> 7, (w, h) -> 1 + h / (spells.size() + 1)),
                 () -> supplyDy.set(-customCategoryDy + 20))
-                .mainColor(new Color(0xFF000000)).bgColor(new Color(0xB0000000)).tooltip(Component.translatable("spell." + MODID + ".subcategory.custom")).textColor(screen.textColor)));
+                .mainColor(new Color(0xFF000000)).bgColor(new Color(0xB0000000)).tooltip(Component.translatable("spell." + MODID + ".subcategory.custom"))));
 
         for (WandSlots.CustomSupplySlot slot : screen.getMenu().customSupplySlots) {
             scrollWidgets.add(new SlotWidget(slot, fromTopLeft(dx % 80 + 7, customCategoryDy + 32 + Math.floorDiv(dx, 80) * 16)).dy(supplyDy));
@@ -105,7 +105,7 @@ public class SpellSupplyPlugin extends BasePlugin {
         // 自定义供应的锁定按钮
         screen.lockButton = (SelectableImageButtonWidget) new SelectableImageButtonWidget(fromTopLeft(7, finalDy - 28), fromTopLeft(80, 16),
                 Identifier.fromNamespaceAndPath(MODID, "textures/gui/ui/wand_lock_button.png"))
-                .selectedTexture(Identifier.fromNamespaceAndPath(MODID, "textures/gui/ui/wand_unlock_button.png")).tooltip(Component.translatable("gui.arcanism.wand.spells.unlock_custom")).dy(supplyDy).mainColor(screen.mainColor);
+                .selectedTexture(Identifier.fromNamespaceAndPath(MODID, "textures/gui/ui/wand_unlock_button.png")).tooltip(Component.translatable("gui.arcanism.wand.spells.unlock_custom")).dy(supplyDy);
         lockCustomSupply = screen.lockButton;
         scrollWidgets.add(screen.lockButton);
 
@@ -116,9 +116,9 @@ public class SpellSupplyPlugin extends BasePlugin {
                 new Coordinate((w, h) -> (-finalDy + h), (w, h) -> 0), 16, supplyDy));
         // 滚动条
         scrollBar = screen.addWidget(new ScrollbarWidget(fromTopLeft(88, 0), fromBottomLeft(4, 0),
-                new Coordinate((w, h) -> (-finalDy + h), (w, h) -> 0), supplyDy, "y").reverseDirection().mainColor(screen.mainColor));
+                new Coordinate((w, h) -> (-finalDy + h), (w, h) -> 0), supplyDy, "y").reverseDirection());
 
-        bottomUpperBound = screen.addWidget(new RectangleWidget(fromTopLeft(93, 0), fromBottomLeft(2, 0)).color(screen.mainColor));
+        bottomUpperBound = screen.addWidget(new RectangleWidget(fromTopLeft(93, 0), fromBottomLeft(2, 0)).mainColor(screen.mainColor));
 
         bottomUpperBound.addAnimation(new Animation.FadeIn.FromTop(.3), 0);
         background.addAnimation(new Animation.FadeIn.FromTop(.5), 0);

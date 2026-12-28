@@ -49,7 +49,7 @@ public class WandWidgets {
             this.originalSize = fromTopLeft(16, 16);
             this.currentSpellId = currentSpellId;
 
-            addChild(new BlankInsertionWidget(fromTopLeft(-8, 16)).mainColor(originalMainColor));
+            addChild(new BlankInsertionWidget(fromTopLeft(-8, 16)));
         }
 
         public void renderNumber(GuiGraphicsExtractor graphics, int n, int x, int y, int mouseX, int mouseY, int renderColor) {
@@ -565,9 +565,9 @@ public class WandWidgets {
                 if (nameWidget != null) functionWidget.addAnimation(new Animation.FadeOut.ToRight(.3), .05);
 
                 nameWidget = (TextWidget) addChild(new TextWidget(fromTopLeft(-104, 0), name)
-                        .color(originalTextColor).addAnimation(new Animation.FadeIn.FromLeft(.3), .1));
+                        .addAnimation(new Animation.FadeIn.FromLeft(.3), .1));
                 functionWidget = (TextWidget) addChild(new TextWidget(fromTopLeft(-104, 9), function)
-                        .color(originalTextColor).addAnimation(new Animation.FadeIn.FromLeft(.3), .15));
+                        .addAnimation(new Animation.FadeIn.FromLeft(.3), .15));
             }
 
             if (!lastStack.isEmpty())
